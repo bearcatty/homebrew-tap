@@ -1,6 +1,6 @@
 cask "vaultpane" do
-  version "1.0.2"
-  sha256 "0cf49487dbcbfdfd2c1d10b6ea79d4e04e692e373d236787e608e0276ed04c8c"
+  version "1.1.0"
+  sha256 "06a70fd245344e28608d50b349dcd64d30fc5fe55e800c4bfdba6621b759083b"
 
   url "https://vaultpane.app/downloads/VaultPane-#{version}.dmg"
   name "VaultPane"
