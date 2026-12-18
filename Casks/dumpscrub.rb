@@ -1,6 +1,6 @@
 cask "dumpscrub" do
-  version "1.0.0"
-  sha256 "7e93d42b9cfa4b09ad4a933b10ae63ed77c561f143deb0f6282ef312b8145466"
+  version "1.0.1"
+  sha256 "d6b52c2990d1fa6b5670a36f6b408bdd59e90fb1795eae20b0283887a325a555"
 
   url "https://dumpscrub.app/downloads/DumpScrub-#{version}.dmg"
   name "DumpScrub"
