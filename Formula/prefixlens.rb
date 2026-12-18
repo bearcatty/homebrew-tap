@@ -1,8 +1,8 @@
 class Prefixlens < Formula
   desc "Zero-MITM LLM prompt cache debugger, Shadow Replay simulator, and CI gate"
   homepage "https://prefixlens.com"
-  url "https://github.com/bearcatty/prefixlens/archive/refs/tags/v1.1.0.tar.gz"
-  sha256 "6fb017b4decff86d734f5c43588ab7a6d60692f63cfeb4fec8ad19d2417dcd8a"
+  url "https://github.com/bearcatty/prefixlens/archive/refs/tags/v1.1.1.tar.gz"
+  sha256 "04ebf6bf239729a5d29facc24532c5ef0189d0608acfd691698b6893a2a62117"
   license "MIT"
 
   depends_on xcode: ["16.0", :build]
