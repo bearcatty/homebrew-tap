@@ -5,6 +5,7 @@ class Prefixlens < Formula
   sha256 "6fb017b4decff86d734f5c43588ab7a6d60692f63cfeb4fec8ad19d2417dcd8a"
   license "MIT"
 
+  depends_on xcode: ["16.0", :build]
   depends_on macos: :sonoma
 
   def install
