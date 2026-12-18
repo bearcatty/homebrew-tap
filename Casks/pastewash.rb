@@ -1,6 +1,6 @@
 cask "pastewash" do
-  version "1.0.1"
-  sha256 "ed02e38470f2395450283d2fb89007c69aa532f2583687a9da5425a4dc4e4573"
+  version "1.0.2"
+  sha256 "5d7c29b8e74bbfde28908564ea3ea4ed4579065da37e0864714f6e900aaa4948"
 
   url "https://pastewash.app/downloads/PasteWash-#{version}.dmg"
   name "PasteWash"
