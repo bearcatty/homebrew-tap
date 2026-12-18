@@ -14,7 +14,7 @@ cask "foldermerge" do
     end
   end
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
 
   app "FolderMerge.app"
 
