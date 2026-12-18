@@ -1,6 +1,6 @@
 cask "aircheck-qc" do
-  version "1.1.0"
-  sha256 "b4735f69590467e690948af5e1cd9d67a8eb73cb443fac22d4bfb23f20146f39"
+  version "1.1.1"
+  sha256 "34991aa8f4f7b2d26955dba012e7e644c14722ae548814521ea904b35606bf12"
 
   url "https://aircheckqc.app/downloads/AirCheckQC-#{version}.dmg"
   name "AirCheck QC"

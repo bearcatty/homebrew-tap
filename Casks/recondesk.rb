@@ -1,6 +1,6 @@
 cask "recondesk" do
-  version "1.0.0"
-  sha256 "ad926b08e78b7a8d2227d271437024f060e0e25073ebbe27408ed0e133a4d781"
+  version "1.0.1"
+  sha256 "9e94ef1d18cd0cc001154c5debb5290909b8af0122085d64642e4771f502ae2c"
 
   url "https://recondesk.app/downloads/ReconDesk-#{version}.dmg"
   name "ReconDesk"
