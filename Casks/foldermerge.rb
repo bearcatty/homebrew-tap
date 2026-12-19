@@ -1,10 +1,10 @@
 cask "foldermerge" do
-  version "1.1.0"
-  sha256 "712d20fc654ecd73f45f8757a2b822756c5a952b84910e1fd3e58225488cbb36"
+  version "1.2.0"
+  sha256 "8241986af6f11d87ded95c83045d6dbcd2eaba3402f6b5118fced175244d8351"
 
   url "https://foldermerge.app/downloads/FolderMerge-#{version}.dmg"
   name "FolderMerge"
-  desc "Offline multi-CSV, TSV, and JSONL folder merger with schema aliasing"
+  desc "Offline Excel (.xlsx), CSV, TSV, and JSONL folder merger with schema aliasing"
   homepage "https://foldermerge.app/"
 
   livecheck do
