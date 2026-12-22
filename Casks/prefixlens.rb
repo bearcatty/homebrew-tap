@@ -1,6 +1,6 @@
 cask "prefixlens" do
-  version "1.2.1"
-  sha256 "ca670e8cd131f4e775168042d6fac14855cc775488d4639635e5e01ad5c13785"
+  version "1.2.2"
+  sha256 "e0b04f225013482757a1d66b5e5a32094c9f3ee5ad04b869b930e118070611ff"
 
   url "https://prefixlens.com/downloads/PrefixLens-#{version}.dmg"
   name "PrefixLens"

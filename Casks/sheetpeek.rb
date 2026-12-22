@@ -1,6 +1,6 @@
 cask "sheetpeek" do
-  version "1.2.1"
-  sha256 "dfdf905e4f526e75b501e6e78543f1483b31739752306b7c94ebe44e12bbd754"
+  version "1.2.2"
+  sha256 "de715777643544a47b1d895c0884fdc277264cebfdd57fdc2ba7d65c404496f9"
 
   url "https://sheetpeek.app/downloads/SheetPeek-#{version}.dmg"
   name "SheetPeek"

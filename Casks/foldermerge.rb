@@ -1,6 +1,6 @@
 cask "foldermerge" do
-  version "1.2.0"
-  sha256 "8241986af6f11d87ded95c83045d6dbcd2eaba3402f6b5118fced175244d8351"
+  version "1.2.1"
+  sha256 "7cb85a39001b19969cc55d77aa3c6bb647b8b4d22ebc468e19dbf7d3040138bb"
 
   url "https://foldermerge.app/downloads/FolderMerge-#{version}.dmg"
   name "FolderMerge"
